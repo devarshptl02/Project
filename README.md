@@ -24,13 +24,13 @@
 
 ### 🛠️ Technology Stack
 
-- **Frontend:** TypeScript, HTML5, CSS3
+- **Frontend:** Javascipt, HTML5, CSS3
 
 ---
 
 ### 🚀 Live Preview & Setup
 
-**Check out the live design here:** [Insert your chaos-to-order live link here]
+**Check out the live design here:** https://chaos-to-order.netlify.app/
 
 **To run this project locally, clone the repository and execute your build steps (e.g., `npm install` and `npm run dev`) depending on the framework environment used during generation.**
 
